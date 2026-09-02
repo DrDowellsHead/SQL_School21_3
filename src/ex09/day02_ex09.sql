@@ -26,6 +26,6 @@ JOIN menu
     ON menu.id = person_order.menu_id
 
 WHERE person.gender = 'female'
-    AND menu.pizza_name = 'pepperoni pizza'
+    AND menu.pizza_name = 'cheese pizza'
 
 ORDER BY name;
